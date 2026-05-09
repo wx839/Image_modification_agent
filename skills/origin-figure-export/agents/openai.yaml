@@ -1,0 +1,4 @@
+interface:
+  display_name: "Origin Figure Export"
+  short_description: "Batch CSV plots to EMF and PNG checks."
+  default_prompt: "Render extracted CSV plot figures from the Image_modification project into EMF files and matching check PNG previews."

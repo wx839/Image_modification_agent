@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "originlab": {
+      "command": "${PROJECT_ROOT}\\originlab-mcp\\.venv\\Scripts\\originlab-mcp.exe"
+    },
+    "visio_server": {
+      "command": "${PROJECT_ROOT}\\Office-Visio-MCP-Server\\.venv\\Scripts\\visio_mcp_server.exe"
+    }
+  }
+}

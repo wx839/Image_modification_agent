@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "visio_server": {
+      "command": "D:\\_Master_research\\Image_modification\\Office-Visio-MCP-Server\\.venv\\Scripts\\visio_mcp_server.exe",
+      "args": [],
+      "env": {}
+    }
+  }
+}
